@@ -36,6 +36,7 @@ const TITLES = {
   "communication-integrations": "Communication & Integrations",
   "security-testing": "Security & Testing",
   "business-productivity": "Business & Productivity",
+  "popular": "Popular (Top GitHub Skills)",
 };
 
 const read = (p) => fs.readFileSync(p, "utf8").replace(/\r\n/g, "\n");

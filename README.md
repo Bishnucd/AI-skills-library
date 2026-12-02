@@ -6,17 +6,17 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/Bishnucd/AI-skill-library?style=flat&color=eab308)](https://github.com/Bishnucd/AI-skill-library/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/Bishnucd/AI-skill-library?style=flat&color=38bdf8)](https://github.com/Bishnucd/AI-skill-library/network/members)
-[![Verified Skills](https://img.shields.io/badge/Verified%20Skills-780-38bdf8.svg)](SKILLS_INDEX.md)
-[![Categories](https://img.shields.io/badge/Categories-20-818cf8.svg)](CATEGORY_INDEX.md)
+[![Verified Skills](https://img.shields.io/badge/Verified%20Skills-800-38bdf8.svg)](SKILLS_INDEX.md)
+[![Categories](https://img.shields.io/badge/Categories-21-818cf8.svg)](CATEGORY_INDEX.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-c084fc.svg)](CONTRIBUTING.md)
 [![Validation](https://img.shields.io/badge/CI%20Validation-100%25%20Passing-10b981.svg)](scripts/validate.mjs)
 
 <p align="center">
-  <b>The open standard library of 780 verified skills across 20 domains for AI coding agents, desktop tools, and mobile applications.</b>
+  <b>The open standard library of 800 verified skills across 21 domains for AI coding agents, desktop tools, and mobile applications.</b>
 </p>
 
-[Browse 780 Skills](SKILLS_INDEX.md) • [Category Index](CATEGORY_INDEX.md) • [Contribute a Skill](CONTRIBUTING.md)
+[Browse 800 Skills](SKILLS_INDEX.md) • [Category Index](CATEGORY_INDEX.md) • [Contribute a Skill](CONTRIBUTING.md)
 
 </div>
 
@@ -25,7 +25,7 @@
 ### ⚡ What It Is
 
 - **Universal:** Standardized instructions (`SKILL.md`) and documentation (`README.md`) compatible with any agent or LLM harness.
-- **100% Authentic:** 780 production-grade skills drawn from official documentation and real-world workflows. Zero synthetic filler.
+- **100% Authentic:** 800 production-grade skills drawn from official documentation and real-world workflows. Zero synthetic filler.
 - **Zero Friction:** Self-contained skill folders you can copy directly into your local agent or application workspace.
 
 ---
@@ -85,10 +85,11 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 
 ---
 
-### 📚 20 Core Domains (780 Skills)
+### 📚 21 Core Domains (800 Skills)
 
 | Category | Skills | Focus |
 |---|:---:|---|
+| **[popular](skills/popular/)** | 20 | Curated top 20 most popular GitHub AI agent skills |
 | **[agent-technologies](skills/agent-technologies/)** | 40 | Evaluation harnesses, skill authoring, agent memory |
 | **[api-development](skills/api-development/)** | 20 | OpenAPI contracts, GraphQL, REST, gRPC specifications |
 | **[app-development](skills/app-development/)** | 40 | Native desktop (macOS, Windows, Linux) and mobile (iOS, Android, Flutter) |
@@ -110,7 +111,7 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 | **[ui-ux-design](skills/ui-ux-design/)** | 20 | Design token architecture, Figma-to-code pipelines, WCAG a11y |
 | **[website-development](skills/website-development/)** | 60 | Backend contracts, OAuth 2.0 flows, frontend performance audits |
 
-👉 Full searchable index of all 780 skills: **[SKILLS_INDEX.md](SKILLS_INDEX.md)**
+👉 Full searchable index of all 800 skills: **[SKILLS_INDEX.md](SKILLS_INDEX.md)**
 
 ---
 

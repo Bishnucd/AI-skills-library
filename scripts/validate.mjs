@@ -34,6 +34,7 @@ const REQUIRED_CATEGORIES = [
   "database-technologies",
   "ml-ai",
   "multimedia-and-creative",
+  "popular",
   "product-management",
   "qa-testing",
   "search-research",

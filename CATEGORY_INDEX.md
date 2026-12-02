@@ -33,7 +33,7 @@ The taxonomy below represents the consolidated, non-overlapping standard library
 
 ---
 
-## Level 1 – Major Categories (20)
+## Level 1 – Major Categories (21)
 
 | # | Category | Scope | Populated Subcategories |
 |---|----------|-------|-------------------------|
@@ -57,6 +57,7 @@ The taxonomy below represents the consolidated, non-overlapping standard library
 | 18 | [technical-writing](#18-technical-writing) | API documentation, user guides, tutorials, docs-as-code | `api-documentation` |
 | 19 | [ui-ux-design](#19-ui-ux-design) | Design systems, design tokens, interaction design, a11y | `design-systems` |
 | 20 | [website-development](#20-website-development) | Web frontend, backend APIs, responsive audits, OAuth | `backend`, `connections`, `frontend` |
+| 21 | [popular](#21-popular) | Curated top 20 most-starred open-source AI agent skills on GitHub | `developer-workflows`, `frontend-and-design`, `agent-efficiency-and-architecture`, `research-and-content` |
 
 ---
 
@@ -269,3 +270,14 @@ Web frontend engineering, backend integrations, and web standards.
 - `backend` – API-first contract development, endpoint validation
 - `connections` – OAuth 2.0 / OIDC integrations and authentication handshakes
 - `frontend` – design system extraction, responsive layout auditing
+
+---
+
+## 21. popular
+
+Curated collection of the 20 most-starred and widely adopted AI agent skills across GitHub.
+
+- `developer-workflows` – engineering code review, Socratic brainstorming, TDD workflows, bloat auditing, gstack, spec-driven development
+- `frontend-and-design` – frontend aesthetics, UI/UX design intelligence, taste-skill, impeccable design vocabulary, motion doctrine, editorial diagrams
+- `agent-efficiency-and-architecture` – caveman token compression, persistent cross-session memory, architecture review, codebase knowledge graphs
+- `research-and-content` – career-ops job automation, last30days multi-source research, prose humanizing, conversion copywriting
