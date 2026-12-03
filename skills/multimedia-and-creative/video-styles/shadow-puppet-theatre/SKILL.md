@@ -7,29 +7,21 @@ metadata:
   caption_style: "IM Fell English hook title + cream/amber highlighted captions below stage"
 ---
 
-# Style 11: Shadow Puppet Theatre (Backlit Cut-Work Silhouettes)
+# Style 11: Shadow Puppet Theatre (Backlit Cut-Work)
 
 - **ID:** `shadow_puppet_theatre`
-- **Reference:** `Shadow-Puppet-Kit.zip` (`Grow With AST` backlit cloth theatre)
-- **Renderer:** `HTML5 2D Canvas` (pure procedural silhouettes, punched cut-work via `destination-out`, colored gels via `multiply`, oil lamp flicker, cloth weave, and rod/pin rigs)
+- **Global References:** Traditional Javanese/Balinese *Wayang Kulit*, `Grow With AST` (`kits/shadow-puppet-kit`)
+- **Kit Stack:** Full `kits/shadow-puppet-kit/` (`ref.js`, `harness.js`, `sound.js`, `vertical.js`, `player.js`, `render.mjs`)
 
-## Visual & Stage Rules
-1. **Lighting & Cloth Screen:**
-   - Warm flickering **backlit oil lamp** radial gradient (`#ffe8a8` → `#ffc868` → `#ee842e` → `#541809`) with subtle organic noise flicker.
-   - Woven cloth texture overlay + soft light diffusion + 12 fps film grain + deep vignette.
-   - Top **lace valance** and bottom **filigree grass/fern** stage border.
-2. **Puppets & Cut-Work:**
-   - Deep ink-black silhouettes (`rgb(20,8,4)`) with **punched cut-out holes/slits** (`destination-out`) for eyes, patterns, and lettering.
-   - **Colored Acetate Gels** (`multiply` layer) behind punched holes: `RED` (`rgb(240,60,46)`), `GOLD` (`rgb(255,214,96)`), `SKY` (`rgb(140,200,230)`).
-   - **Articulated Pivot Pins & Control Rods** running down out of frame; off-screen depth simulated with soft Gaussian blur (`filter: blur(...)`).
-3. **9:16 Reel Layout:**
-   - Top dark hide surround with **Hook Title** (`IM Fell English`), centered `1080×608` 16:9 stage, and bottom **amber-highlighted captions**.
-
-## Captions & Typography
-- **Stage Titles/Stamps:** `IM Fell English` & `Libre Baskerville` cut-out lettering on hanging cards, tags, and red-gel stamps.
-- **9:16 Captions:** Bold cream (`#fff4e2`) & amber (`#ffb347`) highlighted phrases with dark outline below the stage.
-
-## Recommended Sound Scenarios (`sound_library/sound.js`)
-- **Puppet rods & hide:** `tock` (wooden rod taps), `paper` (hide rustle), `stroke` (`brush`)
-- **Scene changes & impacts:** `stamp`, `thud`, `whoosh`, plus synthesized bronze gamelan/gong `tone` hits
-- **Text & counters:** `typing`, `tick`
+## Visual, Lighting & Depth Rules (Full Kit Standard)
+1. **Backlit Cloth & Lamp Pipeline (`ref.js`):**
+   - Flickering **oil-lamp radial gradient** (`lamp()`) + baked **linen cloth `weave()`** (`multiply`) + **half-res `screen` light diffusion** + **12 fps film grain** + dark vignette.
+   - Top lace **`valance()`** and bottom filigree **`ground()`** grass/ferns + soft near-lamp **`nearFern()`**.
+2. **Cut-Work Silhouettes & Colored Gels:**
+   - Deep ink puppets (`rgb(20,8,4)`) with **`cut()` punched holes (`destination-out`)**, **`tear()` flourishes**, and **`pin()` pivot rivets**.
+   - **Colored Acetate Gels** (`multiply` layer: `RED`, `GOLD`, `SKY`) shining through punched holes.
+   - **Proximity Depth:** Puppets held away from the cloth use Gaussian `blur()` + reduced alpha; **control rods** extend down out of frame.
+3. **Spring Physics & Audio Lead:**
+   - Use `H.ease.back`, damped `swing()` on hanging cards/heads, and `LEAD = 0.1s` visual anticipation.
+4. **Captions & SFX:**
+   - `IM Fell English` hook title + cream/amber highlighted captions below stage. SFX: `tock`, `paper`, `stamp`, `thud`, `stroke`, `typing`, `whoosh` + bronze gamelan/gong `tone` hits.

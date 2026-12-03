@@ -10,32 +10,18 @@ metadata:
 # Style 01: 2D Bean-Body Stickman in 3D World
 
 - **ID:** `bean_stickman_3d`
-- **Reference:** `@RicksClips3000` (3 screenshots provided)
-- **Renderer:** Hybrid (`Three.js` 3D perspective environment + `HTML5 2D Canvas` character & caption overlay)
+- **Global References:** `@RicksClips3000`, `Mixamo`/`Three.js` 2D-in-3D storytelling
+- **Kit Stack:** `Three.js` + `postprocessing` (`BloomEffect`, `DepthOfFieldEffect`) + `n8ao` (`N8AOPostPass`) + `kits/common/textures_3d.js` + `kits/common/rig_2d.js`
 
-## Visual & Character Rules
-1. **Head:**
-   - Slightly wide cream-white oval (`width ≈ 1.1 × height`), thick dark outline (`4–5px`, `#141010`).
-   - Subtle warm shading/blush near cheeks or lower edge.
-   - Hand-drawn brown/black hair cap with sketchy ink highlight strokes, plus scene-specific headgear (helmets, caps, headbands, turbans).
-2. **Facial Expressions:**
-   - Minimalist, high-contrast ink strokes: happy `^ ^` arcs, skeptical half-lids, angry angled brows, bold `D` or `o` mouths.
-3. **Torso ("Bean Body"):**
-   - Rounded pill/capsule torso (NOT a single stick line) with thick dark outline (`4–5px`).
-   - Filled with bright, saturated costume colors (e.g., `#f4c430` yellow, `#e87a24` orange, `#66c79a` mint green) + simple hand-drawn details (buttons, collars, name tags, sashes, belts).
-4. **Limbs & Grounding:**
-   - Thin black stick arms and legs (`7–9px` round-capped strokes), small round mitten hands, L-bent stick feet.
-   - Soft dark oval drop shadow directly under the character's feet on the 3D ground plane.
-
-## Environment & Lighting
-- **3D Perspective Scenes (Three.js):** Strong perspective floors (checkered tiles, concrete cells, dirt paths), atmospheric fog/sky, and dramatic **volumetric-style light shafts** + **cast shadows** so the 2D stickman feels anchored in 3D space.
-
-## Captions
-- **1–2 word pop-in captions** centered in the lower third (`y ≈ 70–75%`).
-- **Font:** Extra-bold white sans-serif (`Arial Black` / `Impact` / `Montserrat ExtraBold`, ~64–76px at 1080×1920) with a **thick solid black outline** (`12px` stroke) and subtle drop shadow.
-
-## Recommended Sound Scenarios (`sound_library/sound.js`)
-- **Character pop-ins / expression shifts:** `pop`, `swish`
-- **Props / impacts / digging / doors:** `thud`, `impact`, `tock`
-- **Scene transitions / reveals:** `whoosh`, `riser`, `ding`
-- **Caption emphasis:** `tick` / `pop` (marked `{ minor: true }` under voiceover)
+## Visual, Lighting & Depth Rules
+1. **Bean-Body Stickman Rig (`rig_2d.js`):**
+   - Cream-white oval head (`width ≈ 1.1 × height`), thick dark outline (`4–5px`), warm cheek blush/shading, sketchy hair cap + role headgear.
+   - Bright pill/capsule torso with collars, buttons, pockets, and name badges.
+   - Thin black stick limbs (`7–9px` round caps), mitten hands, L-bent feet, **beat-synced expressions** (`^ ^` happy, half-lid skeptical, wide shocked, furrowed angry, blinks), **squash-and-stretch** on jumps/pops, and `swing()` follow-through.
+2. **Shadows & Reflections:**
+   - **3D Room:** `PCFSoftShadowMap` (`2048×2048`) + `N8AOPostPass` contact AO where walls, counters, and props meet the floor.
+   - **Character Grounding:** `RIG2D.reflect()` soft vertical floor reflection (`14–18%` alpha) + `RIG2D.groundShadow()` contact AO + directional cast shadow.
+3. **Rich Sunlight/Room-Lit Backgrounds (No Flat Blocks):**
+   - Procedural `TEX3D` tiled floors, paneled walls, framed windows with glowing sky/Earth + `BloomEffect`, and warm/cool 3-point key + rim lights.
+4. **Captions & SFX:**
+   - 1–2 word extra-bold white (`Arial Black`, thick black outline) at `y ≈ 70–75%`. SFX: `pop`, `swish`, `whoosh`, `thud`, `impact`, `ding`.

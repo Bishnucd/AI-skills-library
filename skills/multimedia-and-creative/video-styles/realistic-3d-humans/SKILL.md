@@ -10,23 +10,18 @@ metadata:
 # Style 04: Semi-Realistic 3D Humans (Cinematic CGI)
 
 - **ID:** `realistic_3d_humans`
-- **Reference:** 4 Semi-Realistic 3D Human Shorts screenshots (Hospital Bed, Measuring Pole, Store Collapse, Historical Soldier)
-- **Renderer:** `image-generator` (3D-CGI-style keyframes with shallow DOF) + `HTML5 2D Canvas` (2.5D camera pan/zoom/shake, smoke/light-beam overlays, and captions)
+- **Global References:** *Zack D. Films*, Unreal Engine 5 Lumen + Nanite macro-cinematography
+- **Kit Stack:** `image-generator` (3D-CGI keyframes with subsurface scattering & macro DOF) + `HTML5 2D Canvas` (`RIG2D.swing`, volumetric light shafts, smoke/dust particles)
 
-## Visual & Character Rules
-1. **Characters:**
-   - Anatomically proportioned semi-realistic 3D humans with realistic skin, hair, and fabric textures.
-   - Expressive dramatic acting (grief, focus, shock, pain) in medium close-up framing.
-2. **Cinematography & Lighting:**
-   - Shallow depth-of-field (softly blurred background props/crowds).
-   - Dynamic camera angles (tilted/Dutch angles for tension, close-ups for emotion).
-   - Atmospheric effects: fire, rising dark smoke plumes, glowing UI/measurement overlays, or hospital/outdoor sunlight.
-
-## Captions & Typography
-- **2–4 word sentence-case phrases** centered in the lower quarter (`y ≈ 75–78%`).
-- **Font:** Clean bold white sans-serif (`Segoe UI` / `Montserrat Bold`) with a medium black outline (`6–8px`) and soft drop shadow.
-
-## Recommended Sound Scenarios (`sound_library/sound.js`)
-- **Dramatic beats, collapses & battles:** `impact`, `thud`, `riser`
-- **Camera movement & cuts:** `whoosh`, `swish`
-- **Tense/emotional moments:** `ding` (low/reverb) or dark minor `tone` drones
+## Visual, Lighting & Depth Rules
+1. **Materiality & Acting:**
+   - Smooth clay-plastic / semi-realistic 3D humans with subtle **subsurface scattering (SSS)** on skin/ears and controlled specular roughness.
+   - Beat-synced dramatic expressions (pain, shock, focus, grief) in medium close-up framing.
+2. **Shadows, Reflections & Depth:**
+   - Strong **crevice AO & contact shadows** where hands, props, and feet touch surfaces.
+   - Glossy specular reflections on eyes, metal, glass, and fluids.
+   - **Shallow Macro Depth-of-Field:** Razor-sharp focal character with creamy background/foreground bokeh, diagonal volumetric light shafts, and rising smoke/dust.
+3. **Rich Lit Environments:**
+   - Sunlight- or studio-graded backgrounds (warm amber key + cool cyan/blue rim separation)—never flat untextured backdrops.
+4. **Captions & SFX:**
+   - 2–4 word sentence-case bold white with medium black outline (`y ≈ 75–78%`). SFX: `impact`, `thud`, `riser`, `whoosh`, `swish`.

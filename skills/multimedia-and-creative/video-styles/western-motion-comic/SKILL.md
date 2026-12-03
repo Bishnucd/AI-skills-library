@@ -10,21 +10,15 @@ metadata:
 # Style 09: Western Motion-Comic Panels
 
 - **ID:** `western_motion_comic`
-- **Reference:** 4 Comic-Book Explainer screenshots (`COMICS UNLOCKED` style)
-- **Renderer:** `image-generator` (Western comic-book inked & colored panels) + `HTML5 2D Canvas` (panel gutters, 2.5D foreground/background separation, speed-zooms, and center-screen ALL-CAPS captions)
+- **Global References:** *Marvel / DC Motion Comics*, `COMICS UNLOCKED` Shorts
+- **Kit Stack:** `image-generator` (inked & colored comic panels) + `HTML5 2D Canvas` (`RIG2D.swing`, speed-zooms, camera shake, panel gutters, radial speed lines)
 
-## Visual & Comic Rules
-1. **Ink & Color:**
-   - Bold **American comic-book ink linework** with heavy black shadow fills and **cross-hatching** on muscles, clothing, and stone.
-   - High-contrast **comic colorist gradients** (vibrant blues, crimsons, golden solar flares, moody slate skies).
-2. **Panel Composition & Motion:**
-   - **Comic panel framing** with crisp white/black gutters, optional speech bubbles, and rectangular narrative boxes.
-   - **2.5D Motion-Comic Parallax:** Smooth zoom-ins, quick whip-pans between panels, and subtle foreground-vs-background drift.
-
-## Captions & Typography
-- **3–6 word ALL-CAPS bold white sans-serif** (`Impact` / `Montserrat ExtraBold`) centered vertically (`y ≈ 50–55%`) with a **thick black outline** (`10–12px`) and drop shadow.
-
-## Recommended Sound Scenarios (`sound_library/sound.js`)
-- **Panel cuts & page flips:** `paper`, `slap`, `whoosh`, `swish`
-- **Action / punches / reveals:** `impact`, `thud`, `stamp`, `riser`
-- **Power / sunlight / supernatural glow:** `sparkle`, `ding`
+## Visual, Lighting & Depth Rules
+1. **Ink & Colorist Craft:**
+   - Heavy **American comic-book ink cross-hatching** and deep black shadow fills.
+   - High-contrast **colorist gradients** (vibrant cyan/crimson, golden solar flares, moody slate skies).
+2. **Shadows, Reflections & 2.5D Motion:**
+   - **Foreground/Background Separation:** Characters pop forward with crisp cast shadows on panel backgrounds, glossy metallic/eye speculars, and golden sun/lens flares.
+   - **Panel Layout:** Crisp white/black comic gutters, speech bubbles, rectangular narrative boxes, and `RIG2D.squash`/camera shake on impacts.
+3. **Captions & SFX:**
+   - 3–6 word ALL-CAPS bold white (`Impact` / `Montserrat ExtraBold`, thick black outline) centered at `y ≈ 50–55%`. SFX: `paper`, `slap`, `whoosh`, `impact`, `stamp`, `riser`.
