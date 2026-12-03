@@ -16,7 +16,7 @@ metadata:
 ## Visual & Toy-Scale Rules
 1. **Minifigure & Brick Geometry:**
    - Cylindrical head with top stud, tapered trapezoidal torso, curved arms with **C-clamp hands**, and hinged block legs.
-   - Molded glossy hairpieces and **printed 2D face decals** (bold eyebrows, white-dot eye catchlights, expressive mouths).
+   - Molded glossy hairpieces and **printed 2D face decals (`512×512` `THREE.CanvasTexture`)** mapped onto the cylindrical head (never bare 3D spheres), featuring bold eyebrows, white-dot eye catchlights, and dynamic story-matched expressions.
    - Brick-built props, studded ground plates, and plastic foliage.
 2. **Material & Macro Cinematography:**
    - **Glossy ABS plastic sheen** with crisp specular highlights.

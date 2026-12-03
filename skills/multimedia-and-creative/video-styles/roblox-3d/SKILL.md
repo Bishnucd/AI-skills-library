@@ -16,7 +16,7 @@ metadata:
 ## Visual & Character Rules
 1. **Blocky R6/R15 Character Rig:**
    - Rounded-cylinder/beveled-box head, rectangular blocky torso, blocky arms, and blocky legs.
-   - **2D Decal Faces:** Clean cartoon/anime decal faces mapped onto the front of the head (dot eyes, happy `^ ^` arcs, shocked `O_O` eyes, wavy mouths, or **glowing emissive colored eyes** for dramatic/supernatural beats).
+   - **2D Decal Faces (`CanvasTexture`):** Generate a `512×512` `THREE.CanvasTexture` mapped onto the front of the head (never bare 3D spheres) with crisp cartoon/anime eyebrows, eye catchlights, blush, and dynamic story-matched expressions (or **glowing emissive eyes** for supernatural beats).
    - **Outfits & Props:** Brightly colored tunics, hoodies, blazers with emblems, hats, hair meshes, and oversized props.
 2. **Environment & Lighting:**
    - Clean, vibrant 3D worlds (medieval timber-framed houses, school hallways with lockers, festival streets with glowing string lanterns, cobblestone plazas).
