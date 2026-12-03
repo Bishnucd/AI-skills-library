@@ -49,7 +49,7 @@ The taxonomy below represents the consolidated, non-overlapping standard library
 | 10 | [data-engineering](#10-data-engineering) | ETL pipelines, stream processing, warehousing, data lakes | `etl-pipelines` |
 | 11 | [database-technologies](#11-database-technologies) | Migrations, query tuning, relational and NoSQL storage | `migrations`, `performance` |
 | 12 | [ml-ai](#12-ml-ai) | Model evaluation, fine-tuning, RAG pipelines, MLOps | `rag-systems` |
-| 13 | [multimedia-and-creative](#13-multimedia-and-creative) | Image, video, and audio generation, editing, postproduction | `image-editing`, `image-generation`, `video-postproduction`, `video-preproduction`, `audio-postproduction`, `audio-voice` |
+| 13 | [multimedia-and-creative](#13-multimedia-and-creative) | Image, video, and audio generation, editing, postproduction | `image-editing`, `image-generation`, `video-postproduction`, `video-preproduction`, `video-styles`, `audio-postproduction`, `audio-voice` |
 | 14 | [product-management](#14-product-management) | PRDs, user stories, agile roadmaps, feature metrics | `product-strategy` |
 | 15 | [qa-testing](#15-qa-testing) | E2E, integration, contract, unit, and performance testing | `e2e-testing` |
 | 16 | [search-research](#16-search-research) | Deep research, source verification, intelligence gathering | `deep-research`, `verification` |
@@ -197,6 +197,7 @@ Generation, editing, and post-production across visual and auditory media.
 - `image-generation` – diffusion model prompt direction and composition
 - `video-postproduction` – caption synchronization, subtitle alignments
 - `video-preproduction` – storyboard generation and shot listing
+- `video-styles` – 12 distinct animation & visual storytelling style specifications (3D, 2D vector, comic, watercolor, puppet, brickfilm)
 - `audio-postproduction` – podcast cleanup, noise gating, loudness normalization
 - `audio-voice` – voiceover script adaptation, prosody optimization
 
