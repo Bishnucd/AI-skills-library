@@ -37,31 +37,42 @@ The taxonomy below represents the consolidated, non-overlapping standard library
 
 | # | Category | Scope | Populated Subcategories |
 |---|----------|-------|-------------------------|
-| 1 | [agent-technologies](#1-agent-technologies) | Agent architecture: evaluation, authoring, orchestration, memory | `evaluation`, `skill-authoring` |
-| 2 | [api-development](#2-api-development) | API design, REST, GraphQL, gRPC, security, and gateways | `api-design` |
-| 3 | [app-development](#3-app-development) | Installable desktop and mobile applications, packaging, stores | `desktop`, `mobile` |
-| 4 | [automation-workflows](#4-automation-workflows) | Browser automation, document pipelines, scheduled jobs | `browser`, `documents` |
-| 5 | [business-productivity](#5-business-productivity) | Enterprise operations, SOP writing, proposals, and workflows | `operations`, `proposals` |
-| 6 | [cloud-devops](#6-cloud-devops) | Cloud infrastructure, CI/CD, containers, IaC, observability | `ci-cd` |
-| 7 | [communication-integrations](#7-communication-integrations) | Email, meetings, chat platforms, webhooks, notifications | `email`, `meetings` |
-| 8 | [cybersecurity](#8-cybersecurity) | Threat modeling, dependency audits, appsec, incident response | `dependencies`, `threat-modeling` |
-| 9 | [data-analytics](#9-data-analytics) | Profiling, dashboards, statistical analysis, spatial analytics | `analysis`, `visualization`, `geocoding`, `routing` |
-| 10 | [data-engineering](#10-data-engineering) | ETL pipelines, stream processing, warehousing, data lakes | `etl-pipelines` |
-| 11 | [database-technologies](#11-database-technologies) | Migrations, query tuning, relational and NoSQL storage | `migrations`, `performance` |
-| 12 | [ml-ai](#12-ml-ai) | Model evaluation, fine-tuning, RAG pipelines, MLOps | `rag-systems` |
-| 13 | [multimedia-and-creative](#13-multimedia-and-creative) | Image, video, and audio generation, editing, postproduction | `image-editing`, `image-generation`, `video-postproduction`, `video-preproduction`, `video-styles`, `audio-postproduction`, `audio-voice` |
-| 14 | [product-management](#14-product-management) | PRDs, user stories, agile roadmaps, feature metrics | `product-strategy` |
-| 15 | [qa-testing](#15-qa-testing) | E2E, integration, contract, unit, and performance testing | `e2e-testing` |
-| 16 | [search-research](#16-search-research) | Deep research, source verification, intelligence gathering | `deep-research`, `verification` |
-| 17 | [software-engineering](#17-software-engineering) | Code review, test strategy, architecture, refactoring | `code-review`, `testing` |
-| 18 | [technical-writing](#18-technical-writing) | API documentation, user guides, tutorials, docs-as-code | `api-documentation` |
-| 19 | [ui-ux-design](#19-ui-ux-design) | Design systems, design tokens, interaction design, a11y | `design-systems` |
-| 20 | [website-development](#20-website-development) | Web frontend, backend APIs, responsive audits, OAuth | `backend`, `connections`, `frontend` |
-| 21 | [popular](#21-popular) | Curated top 20 most-starred open-source AI agent skills on GitHub | `developer-workflows`, `frontend-and-design`, `agent-efficiency-and-architecture`, `research-and-content` |
+| 1 | [popular](#1-popular) | ⭐ **Pinned:** Curated top 50 most-starred open-source AI agent skills on GitHub | `developer-workflows`, `frontend-and-design`, `agent-efficiency-and-architecture`, `research-and-content` |
+| 2 | [agent-technologies](#2-agent-technologies) | Agent architecture: evaluation, authoring, orchestration, memory | `evaluation`, `skill-authoring` |
+| 3 | [api-development](#3-api-development) | API design, REST, GraphQL, gRPC, security, and gateways | `api-design` |
+| 4 | [app-development](#4-app-development) | Installable desktop and mobile applications, packaging, stores | `desktop`, `mobile` |
+| 5 | [automation-workflows](#5-automation-workflows) | Browser automation, document pipelines, scheduled jobs | `browser`, `documents` |
+| 6 | [business-productivity](#6-business-productivity) | Enterprise operations, SOP writing, proposals, and workflows | `operations`, `proposals` |
+| 7 | [cloud-devops](#7-cloud-devops) | Cloud infrastructure, CI/CD, containers, IaC, observability | `ci-cd` |
+| 8 | [communication-integrations](#8-communication-integrations) | Email, meetings, chat platforms, webhooks, notifications | `email`, `meetings` |
+| 9 | [cybersecurity](#9-cybersecurity) | Threat modeling, dependency audits, appsec, incident response | `dependencies`, `threat-modeling` |
+| 10 | [data-analytics](#10-data-analytics) | Profiling, dashboards, statistical analysis, spatial analytics | `analysis`, `visualization`, `geocoding`, `routing` |
+| 11 | [data-engineering](#11-data-engineering) | ETL pipelines, stream processing, warehousing, data lakes | `etl-pipelines` |
+| 12 | [database-technologies](#12-database-technologies) | Migrations, query tuning, relational and NoSQL storage | `migrations`, `performance` |
+| 13 | [ml-ai](#13-ml-ai) | Model evaluation, fine-tuning, RAG pipelines, MLOps | `rag-systems` |
+| 14 | [multimedia-and-creative](#14-multimedia-and-creative) | Image, video, and audio generation, editing, postproduction | `image-editing`, `image-generation`, `video-postproduction`, `video-preproduction`, `video-styles`, `audio-postproduction`, `audio-voice` |
+| 15 | [product-management](#15-product-management) | PRDs, user stories, agile roadmaps, feature metrics | `product-strategy` |
+| 16 | [qa-testing](#16-qa-testing) | E2E, integration, contract, unit, and performance testing | `e2e-testing` |
+| 17 | [search-research](#17-search-research) | Deep research, source verification, intelligence gathering | `deep-research`, `verification` |
+| 18 | [software-engineering](#18-software-engineering) | Code review, test strategy, architecture, refactoring | `code-review`, `testing` |
+| 19 | [technical-writing](#19-technical-writing) | API documentation, user guides, tutorials, docs-as-code | `api-documentation` |
+| 20 | [ui-ux-design](#20-ui-ux-design) | Design systems, design tokens, interaction design, a11y | `design-systems` |
+| 21 | [website-development](#21-website-development) | Web frontend, backend APIs, responsive audits, OAuth | `backend`, `connections`, `frontend` |
 
 ---
 
-## 1. agent-technologies
+## 1. popular
+
+⭐ **Pinned:** Curated collection of the 50 most-starred and widely adopted AI agent skills across GitHub.
+
+- `developer-workflows` – engineering code review, Socratic brainstorming, TDD workflows, bloat auditing, gstack, spec-driven development, systematic debugging, security review, web app testing
+- `frontend-and-design` – frontend aesthetics, UI/UX design intelligence, taste-skill, impeccable design vocabulary, motion doctrine, editorial diagrams, Vercel React/Next.js guidelines, Emil Kowalski design engineering
+- `agent-efficiency-and-architecture` – caveman token compression, persistent cross-session memory, architecture review, codebase knowledge graphs, MCP builder, skill creator, skills.sh discovery
+- `research-and-content` – career-ops job automation, last30days multi-source research, prose humanizing, conversion copywriting, technical SEO audit, doc co-authoring
+
+---
+
+## 2. agent-technologies
 
 Skills for building and extending the agent layer itself.
 
@@ -73,7 +84,7 @@ Skills for building and extending the agent layer itself.
 
 ---
 
-## 2. api-development
+## 3. api-development
 
 API design, protocol implementation, security, and developer contracts.
 
@@ -84,7 +95,7 @@ API design, protocol implementation, security, and developer contracts.
 
 ---
 
-## 3. app-development
+## 4. app-development
 
 Installable software across mobile, desktop, and embedded runtimes.
 
@@ -94,7 +105,7 @@ Installable software across mobile, desktop, and embedded runtimes.
 
 ---
 
-## 4. automation-workflows
+## 5. automation-workflows
 
 Procedures executed reliably via headless browsers and document processing.
 
@@ -104,7 +115,7 @@ Procedures executed reliably via headless browsers and document processing.
 
 ---
 
-## 5. business-productivity
+## 6. business-productivity
 
 Core business operations, documentation, and proposal scoping.
 
@@ -114,7 +125,7 @@ Core business operations, documentation, and proposal scoping.
 
 ---
 
-## 6. cloud-devops
+## 7. cloud-devops
 
 Cloud hosting, container orchestration, CI/CD, and infrastructure-as-code.
 
@@ -125,7 +136,7 @@ Cloud hosting, container orchestration, CI/CD, and infrastructure-as-code.
 
 ---
 
-## 7. communication-integrations
+## 8. communication-integrations
 
 Connecting agents to interpersonal communication channels and webhook events.
 
@@ -136,7 +147,7 @@ Connecting agents to interpersonal communication channels and webhook events.
 
 ---
 
-## 8. cybersecurity
+## 9. cybersecurity
 
 Proactive defense, vulnerability assessment, and threat modeling.
 
@@ -147,7 +158,7 @@ Proactive defense, vulnerability assessment, and threat modeling.
 
 ---
 
-## 9. data-analytics
+## 10. data-analytics
 
 Turning raw datasets into structured evidence, visualizations, and insights.
 
@@ -159,7 +170,7 @@ Turning raw datasets into structured evidence, visualizations, and insights.
 
 ---
 
-## 10. data-engineering
+## 11. data-engineering
 
 Data infrastructure, batch pipelines, stream ingestion, and warehousing.
 
@@ -169,7 +180,7 @@ Data infrastructure, batch pipelines, stream ingestion, and warehousing.
 
 ---
 
-## 11. database-technologies
+## 12. database-technologies
 
 Database engines, migrations, query performance, and data modeling.
 
@@ -179,7 +190,7 @@ Database engines, migrations, query performance, and data modeling.
 
 ---
 
-## 12. ml-ai
+## 13. ml-ai
 
 Machine learning model lifecycles, evaluation, fine-tuning, and RAG.
 
@@ -189,7 +200,7 @@ Machine learning model lifecycles, evaluation, fine-tuning, and RAG.
 
 ---
 
-## 13. multimedia-and-creative
+## 14. multimedia-and-creative
 
 Generation, editing, and post-production across visual and auditory media.
 
@@ -203,7 +214,7 @@ Generation, editing, and post-production across visual and auditory media.
 
 ---
 
-## 14. product-management
+## 15. product-management
 
 Bridging customer requirements to technical specifications and roadmaps.
 
@@ -213,7 +224,7 @@ Bridging customer requirements to technical specifications and roadmaps.
 
 ---
 
-## 15. qa-testing
+## 16. qa-testing
 
 Comprehensive software quality assurance across automated test layers.
 
@@ -223,7 +234,7 @@ Comprehensive software quality assurance across automated test layers.
 
 ---
 
-## 16. search-research
+## 17. search-research
 
 Systematic investigation, factual verification, and intelligence gathering.
 
@@ -233,7 +244,7 @@ Systematic investigation, factual verification, and intelligence gathering.
 
 ---
 
-## 17. software-engineering
+## 18. software-engineering
 
 Software architecture, code quality, design patterns, and engineering rigor.
 
@@ -244,7 +255,7 @@ Software architecture, code quality, design patterns, and engineering rigor.
 
 ---
 
-## 18. technical-writing
+## 19. technical-writing
 
 Developer documentation, technical guides, and instructional content.
 
@@ -254,7 +265,7 @@ Developer documentation, technical guides, and instructional content.
 
 ---
 
-## 19. ui-ux-design
+## 20. ui-ux-design
 
 User interface design, design tokens, design systems, and usability.
 
@@ -264,7 +275,7 @@ User interface design, design tokens, design systems, and usability.
 
 ---
 
-## 20. website-development
+## 21. website-development
 
 Web frontend engineering, backend integrations, and web standards.
 
@@ -272,13 +283,3 @@ Web frontend engineering, backend integrations, and web standards.
 - `connections` – OAuth 2.0 / OIDC integrations and authentication handshakes
 - `frontend` – design system extraction, responsive layout auditing
 
----
-
-## 21. popular
-
-Curated collection of the 20 most-starred and widely adopted AI agent skills across GitHub.
-
-- `developer-workflows` – engineering code review, Socratic brainstorming, TDD workflows, bloat auditing, gstack, spec-driven development
-- `frontend-and-design` – frontend aesthetics, UI/UX design intelligence, taste-skill, impeccable design vocabulary, motion doctrine, editorial diagrams
-- `agent-efficiency-and-architecture` – caveman token compression, persistent cross-session memory, architecture review, codebase knowledge graphs
-- `research-and-content` – career-ops job automation, last30days multi-source research, prose humanizing, conversion copywriting

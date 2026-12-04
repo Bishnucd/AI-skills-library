@@ -6,7 +6,7 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/Bishnucd/AI-skill-library?style=flat&color=eab308)](https://github.com/Bishnucd/AI-skill-library/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/Bishnucd/AI-skill-library?style=flat&color=38bdf8)](https://github.com/Bishnucd/AI-skill-library/network/members)
-[![Verified Skills](https://img.shields.io/badge/Verified%20Skills-800-38bdf8.svg)](SKILLS_INDEX.md)
+[![Verified Skills](https://img.shields.io/badge/Verified%20Skills-842-38bdf8.svg)](SKILLS_INDEX.md)
 [![Categories](https://img.shields.io/badge/Categories-21-818cf8.svg)](CATEGORY_INDEX.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-c084fc.svg)](CONTRIBUTING.md)
@@ -85,11 +85,11 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 
 ---
 
-### 📚 21 Core Domains (800 Skills)
+### 📚 21 Core Domains (842 Skills)
 
 | Category | Skills | Focus |
 |---|:---:|---|
-| **[popular](skills/popular/)** | 20 | Curated top 20 most popular GitHub AI agent skills |
+| ⭐ **[popular](skills/popular/)** | 50 | **Pinned:** Top 50 most-starred open-source AI agent skills on GitHub |
 | **[agent-technologies](skills/agent-technologies/)** | 40 | Evaluation harnesses, skill authoring, agent memory |
 | **[api-development](skills/api-development/)** | 20 | OpenAPI contracts, GraphQL, REST, gRPC specifications |
 | **[app-development](skills/app-development/)** | 40 | Native desktop (macOS, Windows, Linux) and mobile (iOS, Android, Flutter) |
@@ -102,7 +102,7 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 | **[data-engineering](skills/data-engineering/)** | 20 | ETL/ELT pipelines, columnar Parquet batch processing, lakehouses |
 | **[database-technologies](skills/database-technologies/)** | 40 | Zero-downtime schema migrations, query performance tuning |
 | **[ml-ai](skills/ml-ai/)** | 20 | RAG retrieval, hybrid search, model evaluation, fine-tuning |
-| **[multimedia-and-creative](skills/multimedia-and-creative/)** | 120 | Image editing, prompt direction, video postproduction, audio/voice |
+| **[multimedia-and-creative](skills/multimedia-and-creative/)** | 132 | Image editing, prompt direction, video postproduction, video styles, audio/voice |
 | **[product-management](skills/product-management/)** | 20 | Product Requirements Documents (PRDs), roadmap scoping |
 | **[qa-testing](skills/qa-testing/)** | 20 | Playwright E2E suites, integration test matrices, mock fixtures |
 | **[search-research](skills/search-research/)** | 40 | Multi-source deep research synthesis, source credibility auditing |
@@ -111,7 +111,7 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 | **[ui-ux-design](skills/ui-ux-design/)** | 20 | Design token architecture, Figma-to-code pipelines, WCAG a11y |
 | **[website-development](skills/website-development/)** | 60 | Backend contracts, OAuth 2.0 flows, frontend performance audits |
 
-👉 Full searchable index of all 800 skills: **[SKILLS_INDEX.md](SKILLS_INDEX.md)**
+👉 Full searchable index of all 842 skills: **[SKILLS_INDEX.md](SKILLS_INDEX.md)**
 
 ---
 
