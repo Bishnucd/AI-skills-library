@@ -45,7 +45,7 @@ The taxonomy below represents the consolidated, non-overlapping standard library
 | 6 | [business-productivity](#6-business-productivity) | Enterprise operations, SOP writing, proposals, and workflows | `operations`, `proposals` |
 | 7 | [cloud-devops](#7-cloud-devops) | Cloud infrastructure, CI/CD, containers, IaC, observability | `ci-cd` |
 | 8 | [communication-integrations](#8-communication-integrations) | Email, meetings, chat platforms, webhooks, notifications | `email`, `meetings` |
-| 9 | [cybersecurity](#9-cybersecurity) | Threat modeling, dependency audits, appsec, incident response | `dependencies`, `threat-modeling` |
+| 9 | [cybersecurity](#9-cybersecurity) | Threat modeling, dependency audits, appsec, incident response | `appsec`, `dependencies`, `threat-modeling` |
 | 10 | [data-analytics](#10-data-analytics) | Profiling, dashboards, statistical analysis, spatial analytics | `analysis`, `visualization`, `geocoding`, `routing` |
 | 11 | [data-engineering](#11-data-engineering) | ETL pipelines, stream processing, warehousing, data lakes | `etl-pipelines` |
 | 12 | [database-technologies](#12-database-technologies) | Migrations, query tuning, relational and NoSQL storage | `migrations`, `performance` |
@@ -153,7 +153,7 @@ Proactive defense, vulnerability assessment, and threat modeling.
 
 - `dependencies` – dependency vulnerability triage, CVE scanning
 - `threat-modeling` – STRIDE threat modeling and mitigation strategies
-- `appsec` *(planned)* – OWASP Top 10 auditing, secure code review
+- `appsec` – mobile & web AppSec scanning (MobSF, OWASP ZAP), WAF protection (SafeLine), OWASP Top 10 auditing
 - `incident-response` *(planned)* – incident response playbooks and forensic triage
 
 ---
