@@ -6,7 +6,7 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/Bishnucd/AI-skill-library?style=flat&color=eab308)](https://github.com/Bishnucd/AI-skill-library/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/Bishnucd/AI-skill-library?style=flat&color=38bdf8)](https://github.com/Bishnucd/AI-skill-library/network/members)
-[![Verified Skills](https://img.shields.io/badge/Verified%20Skills-845-38bdf8.svg)](SKILLS_INDEX.md)
+[![Verified Skills](https://img.shields.io/badge/Verified%20Skills-858-38bdf8.svg)](SKILLS_INDEX.md)
 [![Categories](https://img.shields.io/badge/Categories-21-818cf8.svg)](CATEGORY_INDEX.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-c084fc.svg)](CONTRIBUTING.md)
@@ -85,19 +85,19 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 
 ---
 
-### 📚 21 Core Domains (845 Skills)
+### 📚 21 Core Domains (858 Skills)
 
 | Category | Skills | Focus |
 |---|:---:|---|
 | ⭐ **[popular](skills/popular/)** | 50 | **Pinned:** Top 50 most-starred open-source AI agent skills on GitHub |
-| **[agent-technologies](skills/agent-technologies/)** | 40 | Evaluation harnesses, skill authoring, agent memory |
+| **[agent-technologies](skills/agent-technologies/)** | 43 | Evaluation harnesses, skill authoring, agent memory |
 | **[api-development](skills/api-development/)** | 20 | OpenAPI contracts, GraphQL, REST, gRPC specifications |
 | **[app-development](skills/app-development/)** | 40 | Native desktop (macOS, Windows, Linux) and mobile (iOS, Android, Flutter) |
-| **[automation-workflows](skills/automation-workflows/)** | 40 | Headless browser automation, batch processing, document pipelines |
-| **[business-productivity](skills/business-productivity/)** | 40 | SOP engineering, RFP proposals, operational execution |
+| **[automation-workflows](skills/automation-workflows/)** | 42 | Headless browser automation, batch processing, document pipelines |
+| **[business-productivity](skills/business-productivity/)** | 41 | SOP engineering, RFP proposals, operational execution |
 | **[cloud-devops](skills/cloud-devops/)** | 20 | GitHub Actions CI/CD matrix, Docker, Kubernetes, IaC |
 | **[communication-integrations](skills/communication-integrations/)** | 40 | Email triage, meeting summaries, webhooks, Slack/Discord bots |
-| **[cybersecurity](skills/cybersecurity/)** | 43 | STRIDE threat modeling, dependency auditing, AppSec hardening |
+| **[cybersecurity](skills/cybersecurity/)** | 44 | STRIDE threat modeling, dependency auditing, AppSec hardening |
 | **[data-analytics](skills/data-analytics/)** | 80 | CSV profiling, dashboard specs, spatial geocoding, GIS routing |
 | **[data-engineering](skills/data-engineering/)** | 20 | ETL/ELT pipelines, columnar Parquet batch processing, lakehouses |
 | **[database-technologies](skills/database-technologies/)** | 40 | Zero-downtime schema migrations, query performance tuning |
@@ -105,13 +105,13 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 | **[multimedia-and-creative](skills/multimedia-and-creative/)** | 132 | Image editing, prompt direction, video postproduction, video styles, audio/voice |
 | **[product-management](skills/product-management/)** | 20 | Product Requirements Documents (PRDs), roadmap scoping |
 | **[qa-testing](skills/qa-testing/)** | 20 | Playwright E2E suites, integration test matrices, mock fixtures |
-| **[search-research](skills/search-research/)** | 40 | Multi-source deep research synthesis, source credibility auditing |
-| **[software-engineering](skills/software-engineering/)** | 40 | Pull request diff reviews, test strategy architecture |
+| **[search-research](skills/search-research/)** | 42 | Multi-source deep research synthesis, source credibility auditing |
+| **[software-engineering](skills/software-engineering/)** | 42 | Pull request diff reviews, test strategy architecture |
 | **[technical-writing](skills/technical-writing/)** | 20 | OpenAPI endpoint documentation, developer onboarding guides |
 | **[ui-ux-design](skills/ui-ux-design/)** | 20 | Design token architecture, Figma-to-code pipelines, WCAG a11y |
-| **[website-development](skills/website-development/)** | 60 | Backend contracts, OAuth 2.0 flows, frontend performance audits |
+| **[website-development](skills/website-development/)** | 62 | Backend contracts, OAuth 2.0 flows, frontend performance audits |
 
-👉 Full searchable index of all 845 skills: **[SKILLS_INDEX.md](SKILLS_INDEX.md)**
+👉 Full searchable index of all 858 skills: **[SKILLS_INDEX.md](SKILLS_INDEX.md)**
 
 ---
 

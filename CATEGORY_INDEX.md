@@ -38,7 +38,7 @@ The taxonomy below represents the consolidated, non-overlapping standard library
 | # | Category | Scope | Populated Subcategories |
 |---|----------|-------|-------------------------|
 | 1 | [popular](#1-popular) | ⭐ **Pinned:** Curated top 50 most-starred open-source AI agent skills on GitHub | `developer-workflows`, `frontend-and-design`, `agent-efficiency-and-architecture`, `research-and-content` |
-| 2 | [agent-technologies](#2-agent-technologies) | Agent architecture: evaluation, authoring, orchestration, memory | `evaluation`, `skill-authoring` |
+| 2 | [agent-technologies](#2-agent-technologies) | Agent architecture: evaluation, authoring, orchestration, memory | `evaluation`, `orchestration`, `skill-authoring` |
 | 3 | [api-development](#3-api-development) | API design, REST, GraphQL, gRPC, security, and gateways | `api-design` |
 | 4 | [app-development](#4-app-development) | Installable desktop and mobile applications, packaging, stores | `desktop`, `mobile` |
 | 5 | [automation-workflows](#5-automation-workflows) | Browser automation, document pipelines, scheduled jobs | `browser`, `documents` |
@@ -78,7 +78,7 @@ Skills for building and extending the agent layer itself.
 
 - `evaluation` – test sets, graders, and evaluation harnesses
 - `skill-authoring` – authoring, packaging, and verifying SKILL.md specs
-- `orchestration` *(planned)* – task decomposition, multi-agent coordination
+- `orchestration` – task decomposition, multi-agent coordination (GSD spec workflows, Ralph autonomous loops)
 - `memory` *(planned)* – long-term, vector store, and semantic recall
 - `guardrails` *(planned)* – input validation, output safety, prompt injection defense
 
@@ -153,7 +153,7 @@ Proactive defense, vulnerability assessment, and threat modeling.
 
 - `dependencies` – dependency vulnerability triage, CVE scanning
 - `threat-modeling` – STRIDE threat modeling and mitigation strategies
-- `appsec` – mobile & web AppSec scanning (MobSF, OWASP ZAP), WAF protection (SafeLine), OWASP Top 10 auditing
+- `appsec` – mobile & web AppSec scanning (MobSF, OWASP ZAP), WAF protection (SafeLine), security checklists, OWASP Top 10 auditing
 - `incident-response` *(planned)* – incident response playbooks and forensic triage
 
 ---
