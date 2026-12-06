@@ -6,7 +6,7 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/Bishnucd/AI-skill-library?style=flat&color=eab308)](https://github.com/Bishnucd/AI-skill-library/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/Bishnucd/AI-skill-library?style=flat&color=38bdf8)](https://github.com/Bishnucd/AI-skill-library/network/members)
-[![Verified Skills](https://img.shields.io/badge/Verified%20Skills-858-38bdf8.svg)](SKILLS_INDEX.md)
+[![Verified Skills](https://img.shields.io/badge/Verified%20Skills-859-38bdf8.svg)](SKILLS_INDEX.md)
 [![Categories](https://img.shields.io/badge/Categories-21-818cf8.svg)](CATEGORY_INDEX.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34d399.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-c084fc.svg)](CONTRIBUTING.md)
@@ -85,7 +85,7 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 
 ---
 
-### 📚 21 Core Domains (858 Skills)
+### 📚 21 Core Domains (859 Skills)
 
 | Category | Skills | Focus |
 |---|:---:|---|
@@ -95,7 +95,7 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 | **[app-development](skills/app-development/)** | 40 | Native desktop (macOS, Windows, Linux) and mobile (iOS, Android, Flutter) |
 | **[automation-workflows](skills/automation-workflows/)** | 42 | Headless browser automation, batch processing, document pipelines |
 | **[business-productivity](skills/business-productivity/)** | 41 | SOP engineering, RFP proposals, operational execution |
-| **[cloud-devops](skills/cloud-devops/)** | 20 | GitHub Actions CI/CD matrix, Docker, Kubernetes, IaC |
+| **[cloud-devops](skills/cloud-devops/)** | 21 | GitHub Actions CI/CD matrix, Docker, Kubernetes, IaC |
 | **[communication-integrations](skills/communication-integrations/)** | 40 | Email triage, meeting summaries, webhooks, Slack/Discord bots |
 | **[cybersecurity](skills/cybersecurity/)** | 44 | STRIDE threat modeling, dependency auditing, AppSec hardening |
 | **[data-analytics](skills/data-analytics/)** | 80 | CSV profiling, dashboard specs, spatial geocoding, GIS routing |
@@ -111,7 +111,7 @@ cat skills/qa-testing/e2e-testing/playwright-e2e-suite-generator/SKILL.md >> .gi
 | **[ui-ux-design](skills/ui-ux-design/)** | 20 | Design token architecture, Figma-to-code pipelines, WCAG a11y |
 | **[website-development](skills/website-development/)** | 62 | Backend contracts, OAuth 2.0 flows, frontend performance audits |
 
-👉 Full searchable index of all 858 skills: **[SKILLS_INDEX.md](SKILLS_INDEX.md)**
+👉 Full searchable index of all 859 skills: **[SKILLS_INDEX.md](SKILLS_INDEX.md)**
 
 ---
 
